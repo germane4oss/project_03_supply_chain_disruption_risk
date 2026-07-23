@@ -1,0 +1,251 @@
+supplier_id,origin_region,destination_region,category,route_distance_km,on_time_delivery_pct,defect_rate_pct,avg_lead_time_days,lead_time_variability_days,disruption_events_last_year,monthly_volume_units,unit_cost_usd
+1,Asia,North America,Electronics,7150,92.3,2.95,18.1,3.6,1,1634,8.2
+2,South America,Europe,Components,8999,75.3,3.81,24.3,6.6,1,390,21.0
+3,North America,North America,Textiles,2824,91.9,1.65,14.5,3.2,1,763,21.42
+4,Europe,North America,Textiles,5625,81.8,3.57,20.2,5.5,0,1497,15.19
+5,Europe,Europe,Raw Materials,10444,75.2,3.03,24.8,6.3,1,1057,28.69
+6,South America,North America,Packaging,3769,96.4,2.35,14.4,2.7,0,1097,8.86
+7,Asia,Asia,Packaging,3533,90.8,2.22,15.6,3.6,0,940,17.23
+8,North America,North America,Raw Materials,6607,83.4,3.28,20.2,5.1,0,1015,16.05
+9,Asia,North America,Raw Materials,8533,99.0,0.64,15.3,1.4,0,1172,19.84
+10,Asia,Europe,Raw Materials,6034,83.6,2.49,19.3,4.8,0,617,23.51
+11,North America,Asia,Textiles,9987,89.8,2.87,20.6,3.9,0,1207,12.08
+12,South America,North America,Components,8570,89.3,1.4,18.9,3.5,1,419,27.08
+13,North America,North America,Textiles,8525,82.3,2.84,21.5,5.1,0,1015,21.7
+14,South America,Asia,Textiles,7662,95.1,3.01,17.7,3.2,0,963,5.0
+15,North America,Asia,Textiles,12983,86.1,4.16,24.3,5.0,1,684,5.0
+16,South America,Europe,Electronics,5385,84.3,2.66,18.8,4.7,1,892,20.95
+17,North America,Europe,Textiles,800,99.0,0.86,10.4,1.5,0,682,18.36
+18,Asia,Europe,Electronics,10813,78.8,3.42,24.3,5.9,1,525,20.44
+19,South America,Europe,Packaging,4627,66.3,4.87,24.3,8.3,3,776,21.7
+20,Europe,Europe,Packaging,6324,99.0,0.27,13.4,1.1,0,514,22.14
+21,North America,North America,Raw Materials,9929,99.0,0.1,13.0,0.5,0,1013,28.57
+22,Europe,North America,Electronics,1193,86.0,3.42,16.0,4.7,0,497,11.37
+23,Asia,North America,Electronics,2245,72.3,5.15,21.3,7.5,1,1149,11.51
+24,South America,Asia,Textiles,1196,86.8,3.31,15.7,4.6,0,486,11.48
+25,South America,Europe,Raw Materials,3618,85.0,2.31,17.3,4.5,0,702,23.52
+26,North America,Europe,Raw Materials,7319,84.4,1.54,19.4,4.3,0,681,31.82
+27,Europe,Europe,Textiles,7573,78.6,3.73,22.4,6.0,1,1364,17.61
+28,South America,Asia,Electronics,6829,97.0,3.31,16.8,3.0,1,1016,5.0
+29,North America,North America,Textiles,1762,95.3,2.82,13.6,3.1,0,826,5.79
+30,Europe,North America,Textiles,800,75.8,4.43,19.0,6.7,1,1075,14.27
+31,Europe,North America,Packaging,6163,95.1,1.82,16.0,2.7,0,162,15.71
+32,Asia,Europe,Electronics,4585,99.0,0.23,10.9,0.5,1,885,16.42
+33,Asia,Asia,Electronics,7378,89.5,1.98,18.4,3.7,0,1599,21.14
+34,North America,Europe,Raw Materials,8106,85.4,2.79,20.4,4.6,0,946,18.31
+35,South America,Europe,Packaging,6415,85.1,1.62,18.7,4.3,1,924,30.09
+36,Asia,Asia,Electronics,8280,94.6,2.0,17.7,2.9,0,1092,14.72
+37,South America,North America,Packaging,6688,73.7,4.71,23.7,7.1,3,1213,14.12
+38,South America,Europe,Electronics,7590,88.8,1.68,18.6,3.7,0,201,24.98
+39,Europe,Europe,Packaging,3886,86.8,3.7,17.8,4.7,0,311,7.66
+40,North America,Europe,Electronics,5461,99.0,0.1,12.1,0.7,0,974,23.55
+41,Asia,Asia,Components,6590,86.3,2.32,18.9,4.3,0,650,21.85
+42,South America,North America,Electronics,8462,99.0,0.47,14.6,1.0,0,1359,18.86
+43,North America,Asia,Electronics,4819,75.7,2.3,20.5,6.0,1,790,35.21
+44,Europe,North America,Electronics,7564,94.2,1.99,17.3,2.9,0,223,15.2
+45,Asia,Europe,Textiles,5202,87.8,0.41,16.5,3.4,0,456,38.71
+46,South America,Europe,Electronics,5647,80.5,3.31,20.4,5.6,0,80,19.3
+47,Europe,Asia,Packaging,8489,91.5,2.9,19.1,3.7,0,818,9.67
+48,South America,Europe,Packaging,800,98.8,0.82,10.9,1.8,0,834,20.96
+49,North America,North America,Packaging,2111,86.7,3.31,16.4,4.6,0,751,11.64
+50,South America,North America,Components,1553,73.9,4.59,20.1,7.0,2,1278,15.07
+51,South America,Europe,Textiles,800,87.2,1.94,14.6,4.0,0,1319,24.35
+52,Asia,Asia,Raw Materials,3965,79.0,2.8,19.4,5.6,0,840,26.12
+53,Europe,North America,Textiles,8248,85.9,3.01,20.5,4.6,2,153,15.6
+54,Europe,Asia,Raw Materials,5145,85.8,1.6,17.7,4.1,1,1116,29.53
+55,Europe,Europe,Textiles,6593,70.9,3.27,23.5,7.1,2,1094,31.73
+56,Asia,North America,Packaging,9268,71.3,2.97,25.0,6.9,0,1008,34.11
+57,North America,North America,Components,9983,91.5,1.3,19.2,3.1,0,1244,25.28
+58,Asia,Europe,Textiles,5793,81.3,1.82,19.4,4.9,0,492,33.0
+59,North America,North America,Components,10061,67.7,6.34,28.4,8.6,2,1603,5.61
+60,North America,North America,Textiles,6276,95.5,1.56,15.8,2.6,0,564,17.76
+61,South America,Europe,Packaging,3488,91.8,2.51,15.5,3.5,0,1162,13.2
+62,North America,Asia,Electronics,4217,81.4,2.9,19.0,5.3,0,309,22.23
+63,Europe,North America,Packaging,1558,77.0,4.05,19.0,6.4,0,574,16.48
+64,South America,North America,Electronics,3336,95.8,1.4,13.7,2.5,0,1431,19.06
+65,Europe,North America,Textiles,4926,88.3,0.5,16.2,3.4,0,809,37.14
+66,Europe,Europe,Raw Materials,8411,99.0,0.1,12.5,0.5,0,1194,18.51
+67,South America,Asia,Raw Materials,11162,91.2,1.45,20.2,3.2,0,983,24.3
+68,Europe,Asia,Raw Materials,1853,91.8,1.94,14.1,3.3,0,863,18.69
+69,Asia,Asia,Components,7178,86.4,2.33,19.3,4.3,0,1377,21.61
+70,Europe,Asia,Packaging,2878,95.3,1.3,13.5,2.5,0,817,20.57
+71,South America,North America,Textiles,7424,93.0,1.2,17.1,2.9,0,277,24.51
+72,Asia,North America,Packaging,5607,97.5,0.1,14.0,1.7,0,619,30.53
+73,Europe,Europe,Raw Materials,800,80.8,1.62,16.1,4.9,1,1093,35.47
+74,Asia,Asia,Electronics,8785,83.6,2.46,21.2,4.8,0,1038,23.77
+75,North America,Asia,Electronics,4185,82.8,2.31,18.2,4.9,0,352,26.23
+76,Europe,North America,Raw Materials,4398,96.8,2.14,14.6,2.6,0,646,10.5
+77,Europe,North America,Textiles,2791,99.0,0.61,11.4,1.3,0,696,19.45
+78,Asia,North America,Packaging,4037,82.5,2.05,18.1,4.8,3,772,29.28
+79,North America,North America,Textiles,7284,82.9,2.06,20.1,4.8,1,418,28.62
+80,North America,Europe,Electronics,5432,90.5,1.71,16.7,3.4,0,680,22.59
+81,South America,Europe,Electronics,6986,84.5,1.85,19.4,4.4,0,645,28.72
+82,Europe,Europe,Textiles,7086,95.8,0.81,15.9,2.3,0,1170,24.74
+83,Asia,North America,Electronics,9962,65.9,3.84,27.4,8.1,2,1183,32.34
+84,South America,Asia,Electronics,4972,80.1,2.91,19.8,5.5,2,849,23.77
+85,North America,Europe,Packaging,1569,81.5,3.31,17.4,5.4,1,763,18.12
+86,North America,Asia,Textiles,9202,66.6,4.52,27.1,8.2,2,949,24.83
+87,Asia,Asia,Components,5006,83.7,5.31,20.2,5.7,0,614,5.0
+88,Europe,North America,Electronics,9344,79.2,2.94,23.0,5.6,0,499,24.62
+89,South America,North America,Textiles,7150,91.7,4.98,19.4,4.4,0,571,5.0
+90,South America,Asia,Textiles,5607,99.0,2.18,14.4,2.0,0,678,5.36
+91,Europe,Europe,Textiles,7046,85.1,2.15,19.4,4.4,1,493,24.93
+92,South America,North America,Textiles,11853,78.0,3.0,25.0,5.9,1,957,25.5
+93,South America,Europe,Raw Materials,12231,89.2,3.08,22.3,4.1,0,1155,10.77
+94,Europe,Europe,Textiles,6208,98.5,1.54,15.0,2.1,0,345,14.21
+95,South America,Asia,Raw Materials,6481,77.2,2.31,21.2,5.8,1,909,33.26
+96,Europe,North America,Textiles,9229,80.5,3.54,22.9,5.6,0,823,17.06
+97,Asia,Asia,Packaging,3463,89.7,0.1,14.6,3.0,0,1020,40.23
+98,North America,Asia,Components,6999,86.0,2.45,19.3,4.4,0,895,20.96
+99,North America,North America,Components,5922,93.2,1.2,16.0,2.8,0,391,24.15
+100,Asia,North America,Components,6942,85.5,1.08,18.7,4.0,0,458,34.98
+101,South America,Europe,Components,3500,94.1,1.34,14.2,2.7,0,910,21.72
+102,Asia,North America,Components,1231,80.2,4.04,17.9,5.9,0,1260,12.59
+103,South America,North America,Components,800,88.1,2.29,14.6,4.0,0,125,19.93
+104,Asia,Europe,Electronics,2648,86.2,2.46,16.4,4.4,0,1021,20.66
+105,South America,Asia,Textiles,4624,79.1,4.49,20.7,6.2,0,1316,9.51
+106,South America,Asia,Packaging,5120,74.3,4.1,22.1,6.8,0,846,19.34
+107,South America,North America,Raw Materials,11812,95.3,1.97,19.8,2.8,0,1093,14.11
+108,North America,Asia,Packaging,9318,83.5,1.94,21.3,4.6,0,654,29.1
+109,Europe,North America,Textiles,3114,78.7,3.3,19.1,5.8,0,858,21.63
+110,North America,Asia,Textiles,7043,87.6,2.5,19.0,4.2,0,333,18.45
+111,Europe,Asia,Textiles,4779,98.3,1.03,13.8,2.0,0,80,19.46
+112,South America,Asia,Packaging,5147,67.1,4.55,24.3,8.1,3,1230,23.83
+113,North America,North America,Components,6556,73.6,3.41,22.9,6.7,1,555,26.92
+114,Europe,Asia,Raw Materials,7858,81.2,3.91,22.0,5.7,1,741,12.57
+115,North America,North America,Components,4982,99.0,1.32,12.9,1.4,0,415,11.15
+116,North America,Europe,Components,9192,88.9,1.12,19.3,3.5,0,407,30.39
+117,Asia,Europe,Raw Materials,2574,95.5,1.64,13.4,2.6,0,839,16.94
+118,Asia,North America,Raw Materials,6019,79.9,4.45,21.4,6.1,0,645,9.03
+119,Asia,North America,Electronics,13000,77.3,3.12,26.0,6.0,2,1032,25.24
+120,Asia,Asia,Electronics,6669,91.3,1.38,17.1,3.2,0,1058,24.72
+121,Europe,Europe,Packaging,10300,90.8,3.21,20.7,3.9,1,1012,7.51
+122,North America,Europe,Packaging,6275,92.6,1.44,16.5,3.0,0,984,22.64
+123,North America,Europe,Electronics,7742,85.2,1.89,19.7,4.3,0,1452,27.38
+124,Europe,Europe,Packaging,5830,89.9,1.63,17.1,3.5,0,526,24.02
+125,South America,Asia,Components,5489,88.5,1.58,17.2,3.7,0,881,26.32
+126,North America,North America,Raw Materials,3662,97.1,2.33,14.1,2.6,0,1296,8.29
+127,Asia,Asia,Raw Materials,7291,94.8,1.08,16.4,2.5,0,1343,23.41
+128,South America,Asia,Raw Materials,3445,73.9,4.19,21.2,6.9,1,402,18.95
+129,North America,Europe,Packaging,7997,68.5,5.01,26.1,8.0,0,791,17.66
+130,North America,North America,Raw Materials,9256,95.7,0.49,17.2,2.2,0,1375,28.03
+131,North America,North America,Components,7100,96.5,0.1,15.2,1.9,0,1078,33.35
+132,North America,Asia,Raw Materials,5141,76.1,2.07,20.5,5.8,4,968,36.98
+133,Asia,Asia,Packaging,7362,69.3,3.33,24.5,7.3,2,824,33.17
+134,North America,North America,Raw Materials,5074,89.1,2.17,17.1,3.8,0,766,19.88
+135,South America,North America,Electronics,8807,95.8,0.93,17.1,2.3,0,1001,23.55
+136,Europe,North America,Components,800,99.0,0.1,9.1,0.8,0,812,26.94
+137,North America,North America,Raw Materials,4993,92.5,1.55,15.8,3.1,0,885,21.71
+138,Asia,Asia,Raw Materials,800,84.5,2.52,15.6,4.7,2,928,22.18
+139,Europe,Asia,Components,1515,78.7,2.61,17.7,5.6,0,663,28.46
+140,Europe,North America,Textiles,10092,88.2,2.23,20.7,4.0,0,1086,20.36
+141,South America,Asia,Components,8686,86.4,3.04,20.7,4.5,0,1920,14.65
+142,Asia,North America,Textiles,3842,79.5,3.61,19.6,5.8,2,278,17.71
+143,Europe,Europe,Textiles,1492,99.0,0.1,8.8,0.5,0,1013,25.75
+144,Europe,Europe,Packaging,800,99.0,0.23,9.2,0.8,0,634,20.12
+145,South America,Asia,Components,4370,97.7,0.71,13.5,2.0,0,1102,23.35
+146,South America,Asia,Raw Materials,13000,78.7,2.74,25.4,5.7,1,916,27.13
+147,Asia,North America,Packaging,7305,96.3,1.52,16.3,2.5,0,1167,17.23
+148,Asia,North America,Packaging,4321,92.6,0.97,15.0,2.8,0,1311,27.19
+149,South America,North America,Textiles,7395,91.4,1.45,17.6,3.2,0,967,23.99
+150,Asia,North America,Textiles,1317,99.0,1.69,11.1,1.8,0,1296,9.56
+151,South America,Asia,Packaging,5108,91.6,0.49,15.5,2.9,0,80,33.18
+152,Europe,Asia,Components,6298,95.4,1.74,16.0,2.7,0,1457,16.19
+153,South America,North America,Raw Materials,5742,96.2,2.66,15.9,2.9,0,1031,6.17
+154,Europe,Asia,Textiles,8372,92.6,2.56,18.6,3.4,0,1277,11.62
+155,Europe,Europe,Packaging,7034,73.5,4.88,24.0,7.2,0,473,12.76
+156,North America,Europe,Packaging,8005,88.7,2.07,19.1,3.8,0,609,21.3
+157,Asia,Europe,Components,3935,83.4,3.0,18.3,5.0,0,951,18.74
+158,North America,North America,Components,8693,77.0,3.84,23.6,6.3,1,894,18.5
+159,North America,Asia,Electronics,10887,99.0,0.1,16.2,1.0,0,999,25.62
+160,South America,North America,Raw Materials,3090,99.0,0.1,10.9,0.9,0,1280,23.1
+161,South America,North America,Electronics,3337,99.0,0.48,12.1,1.6,0,282,23.04
+162,North America,North America,Components,10007,89.7,1.63,19.9,3.5,1,1241,24.34
+163,Europe,North America,Electronics,5426,99.0,0.28,13.6,1.6,0,903,25.66
+164,Europe,North America,Raw Materials,10211,91.3,3.66,20.8,4.0,1,829,5.0
+165,Europe,North America,Packaging,4672,90.4,2.23,16.5,3.6,0,385,17.61
+166,South America,Asia,Components,10365,81.4,4.93,24.2,6.0,1,1076,5.0
+167,Europe,Asia,Packaging,6394,91.5,1.74,17.1,3.3,0,80,21.02
+168,Asia,North America,Textiles,6775,88.6,2.14,18.3,3.9,2,1127,20.81
+169,Europe,North America,Textiles,10694,74.7,2.9,25.0,6.3,1,378,30.57
+170,Asia,Europe,Electronics,4915,85.8,1.42,17.4,4.1,1,919,31.26
+171,Asia,Asia,Textiles,3177,87.0,2.15,16.4,4.1,2,858,22.68
+172,Asia,Asia,Components,4654,99.0,0.57,11.7,0.8,0,1309,15.72
+173,South America,Asia,Components,7357,95.3,0.88,16.2,2.4,0,837,24.72
+174,North America,Europe,Electronics,1303,88.9,2.56,14.8,4.0,0,657,16.27
+175,North America,Europe,Components,7912,90.2,1.93,18.5,3.6,0,723,20.76
+176,Europe,North America,Components,4384,86.9,1.46,16.8,3.9,1,1346,29.46
+177,North America,Asia,Packaging,9443,87.0,2.81,20.9,4.4,0,1088,16.1
+178,Asia,Asia,Electronics,800,77.0,2.83,17.8,5.9,1,765,28.38
+179,South America,North America,Packaging,3640,85.6,1.89,16.9,4.3,1,817,26.85
+180,North America,Asia,Textiles,941,82.7,3.69,16.9,5.3,0,351,12.88
+181,South America,North America,Components,3521,75.3,2.89,20.1,6.3,0,1036,29.92
+182,Asia,Asia,Electronics,6743,91.6,1.15,17.0,3.1,1,284,26.75
+183,Europe,Asia,Textiles,5462,91.4,1.7,16.5,3.3,1,1163,21.6
+184,North America,North America,Textiles,5240,73.1,4.7,22.9,7.2,4,945,15.02
+185,Europe,Europe,Electronics,5522,88.2,2.94,18.0,4.2,1,1735,13.44
+186,Europe,North America,Textiles,6610,97.8,1.48,15.4,2.2,0,515,15.75
+187,Asia,Europe,Packaging,2974,96.7,0.66,12.8,2.1,0,864,25.15
+188,Europe,Asia,Packaging,8121,98.7,1.74,16.3,2.2,1,1529,12.1
+189,Asia,North America,Packaging,7988,87.7,1.85,19.2,3.9,0,1317,24.68
+190,Europe,Europe,Components,7155,82.3,4.0,21.3,5.5,1,656,10.42
+191,North America,Asia,Textiles,7670,78.6,3.53,22.4,6.0,1,978,19.58
+192,North America,North America,Components,6889,90.9,1.74,17.6,3.4,0,901,21.68
+193,North America,North America,Textiles,12105,87.7,0.1,20.9,3.3,0,999,42.05
+194,Europe,Europe,Textiles,5739,99.0,1.75,14.0,1.7,0,655,8.3
+195,South America,Europe,Electronics,5079,95.7,0.1,14.1,2.0,0,869,33.29
+196,Asia,Europe,Raw Materials,3739,86.6,2.24,16.9,4.2,1,341,22.24
+197,Europe,North America,Components,2903,76.2,3.28,19.7,6.2,0,947,25.01
+198,Asia,Asia,Packaging,2267,85.0,2.47,16.5,4.6,0,1058,22.05
+199,Europe,Europe,Electronics,3334,89.3,1.65,15.6,3.6,0,820,24.66
+200,South America,North America,Electronics,5788,86.4,2.53,18.5,4.4,1,335,19.63
+201,Europe,Asia,Packaging,7003,80.6,1.82,20.4,5.0,2,1246,33.81
+202,South America,Asia,Components,6153,91.0,2.24,17.3,3.5,0,1028,16.79
+203,Europe,Europe,Electronics,3703,81.8,1.96,18.0,4.9,0,646,30.97
+204,North America,North America,Electronics,8701,83.3,3.34,21.7,5.1,0,802,15.54
+205,Europe,Europe,Electronics,8218,90.9,1.9,18.5,3.4,0,375,20.22
+206,Europe,Europe,Packaging,5521,86.0,3.39,18.9,4.7,0,541,11.71
+207,South America,North America,Electronics,4041,89.5,1.61,16.0,3.6,0,712,24.74
+208,South America,Europe,Packaging,7645,88.3,0.89,18.3,3.5,1,1330,33.36
+209,Europe,Asia,Packaging,6564,77.9,3.51,21.8,6.1,1,676,20.71
+210,South America,North America,Packaging,1656,84.0,2.87,16.5,4.9,1,1124,19.38
+211,Europe,Asia,Components,5796,99.0,1.4,13.6,1.4,0,712,10.53
+212,North America,North America,Packaging,6786,77.9,3.64,22.0,6.1,1,987,19.39
+213,South America,Asia,Components,3301,71.3,5.64,22.6,7.8,0,851,7.92
+214,Europe,Europe,Components,6570,72.6,4.89,24.0,7.4,1,1206,13.74
+215,North America,North America,Textiles,1636,87.9,2.01,15.0,3.9,1,713,22.85
+216,Europe,Asia,Components,10009,86.3,1.24,20.6,3.9,1,350,32.37
+217,Asia,North America,Packaging,9744,82.7,0.36,20.8,4.2,0,416,45.0
+218,Asia,Europe,Packaging,5242,99.0,1.28,13.9,1.8,0,714,15.23
+219,Europe,North America,Raw Materials,7090,61.8,4.14,26.7,8.8,3,463,34.57
+220,South America,Asia,Packaging,800,91.2,1.59,13.3,3.3,0,1044,22.83
+221,Asia,Asia,Electronics,2531,99.0,0.59,11.0,1.2,0,737,18.87
+222,Europe,Asia,Textiles,5119,77.2,3.14,20.8,6.0,1,1731,25.15
+223,North America,Europe,Textiles,2784,84.5,2.57,17.0,4.7,0,292,21.59
+224,Asia,Europe,Electronics,8143,81.1,2.95,21.7,5.4,1,971,22.17
+225,North America,Europe,Components,11992,80.6,3.47,24.7,5.6,1,505,17.71
+226,Europe,Asia,Electronics,2470,87.2,3.54,16.6,4.6,1,727,8.83
+227,South America,Asia,Components,3488,99.0,1.71,12.0,1.4,0,949,6.79
+228,North America,North America,Electronics,6706,99.0,0.1,13.0,0.7,0,86,25.92
+229,North America,Europe,Packaging,10833,85.4,2.76,22.2,4.6,0,983,18.61
+230,Asia,North America,Components,2333,99.0,0.52,9.8,0.6,0,1566,14.84
+231,Europe,North America,Components,6747,88.3,2.15,18.4,3.9,0,741,20.94
+232,South America,Asia,Packaging,11464,99.0,0.1,16.4,0.8,0,991,27.19
+233,Asia,North America,Textiles,1045,86.9,2.18,15.0,4.2,0,1259,22.5
+234,South America,Asia,Components,2157,90.2,2.52,15.0,3.8,1,843,15.1
+235,Europe,Europe,Raw Materials,4729,89.4,0.94,16.1,3.3,1,697,31.41
+236,North America,North America,Components,4438,99.0,0.1,7.4,0.5,0,103,34.25
+237,North America,Europe,Components,8438,94.9,0.92,17.1,2.5,0,1124,24.82
+238,Europe,Europe,Raw Materials,6725,80.2,2.3,20.6,5.3,2,860,29.68
+239,Europe,Asia,Components,800,94.9,0.26,11.6,2.3,0,546,31.28
+240,North America,Europe,Textiles,7546,83.0,1.81,20.1,4.7,2,944,30.89
+241,Asia,Asia,Textiles,4267,82.7,2.31,18.3,4.9,1,696,26.45
+242,North America,Asia,Components,9823,95.3,0.78,17.8,2.4,1,715,25.7
+243,Asia,Asia,Components,4117,87.5,1.8,16.7,3.9,0,1112,25.4
+244,North America,Europe,Raw Materials,4090,92.2,2.66,15.9,3.5,1,432,11.19
+245,North America,North America,Components,7623,87.1,1.69,19.0,4.0,1,1267,26.98
+246,Asia,Europe,Raw Materials,8289,93.1,2.78,18.5,3.4,0,411,8.91
+247,South America,North America,Packaging,7344,93.0,2.29,17.6,3.2,0,668,13.76
+248,Europe,Europe,Raw Materials,943,68.6,3.42,20.4,7.5,0,1573,33.1
+249,South America,Asia,Raw Materials,7614,92.7,0.88,17.1,2.8,0,1295,27.91
+250,Asia,Europe,Electronics,2897,76.9,2.24,18.9,5.8,3,934,34.28
